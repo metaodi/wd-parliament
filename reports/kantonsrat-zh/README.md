@@ -1,6 +1,6 @@
 # wd-parliament — suggested Wikidata edits
 
-Generated: 2026-11-23 06:20 UTC
+Generated: 2026-11-30 06:21 UTC
 
 **442 suggested edits** across **180 sitting members** in **1 chamber(s)**.
 
