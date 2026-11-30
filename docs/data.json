@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-23 06:19 UTC",
-  "total_suggestions": 2187,
+  "generated": "2026-11-30 06:21 UTC",
+  "total_suggestions": 2190,
   "total_members": 246,
   "quickstatements": 2,
   "bodies": [
@@ -9,14 +9,35 @@
       "label": "Swiss National Council",
       "position_qid": "Q18510612",
       "member_count": 200,
-      "matched_by_identifier": 199,
-      "matched_by_name": 1,
+      "matched_by_identifier": 198,
+      "matched_by_name": 2,
       "unmatched": 0,
       "wikidata_open": 1894,
       "identifier_mismatches": 0,
-      "identifier_hit_rate": 99.5,
+      "identifier_hit_rate": 99.0,
       "error": null,
       "suggestions": [
+        {
+          "kind": "ADD_IDENTIFIER",
+          "priority": 1,
+          "member": "Christian Rathgeb",
+          "person_qid": "Q15794241",
+          "person_number": 18118,
+          "qid_source": "name",
+          "constituency": "GR",
+          "parl_group": "RL",
+          "detail": "Add P1307 (Swiss parliament ID) '18118'. The item was found by name and birth date; recording the identifier makes every future comparison exact. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.",
+          "links": {
+            "position": "https://www.wikidata.org/wiki/Q18510612",
+            "item": "https://www.wikidata.org/wiki/Q15794241"
+          },
+          "payload": {
+            "property": "P1307",
+            "parliament_id": "18118",
+            "biography": "https://www.parlament.ch/de/biografie/wd/18118",
+            "source_url": "https://www.parlament.ch/de/biografie/wd/18118"
+          }
+        },
         {
           "kind": "DUPLICATE_SOURCE_LINK",
           "priority": 1,
@@ -6917,21 +6938,25 @@
           }
         },
         {
-          "kind": "ADD_END_DATE",
+          "kind": "FIX_START_DATE",
           "priority": 2,
           "member": "Christian Rathgeb",
           "person_qid": "Q15794241",
-          "person_number": null,
-          "qid_source": null,
-          "constituency": null,
-          "parl_group": null,
-          "detail": "Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; add an end date (P582). parlament.ch gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.",
+          "person_number": 18118,
+          "qid_source": "name",
+          "constituency": "GR",
+          "parl_group": "RL",
+          "detail": "Wikidata's start date (P580) is 2026-12-01, but parlament.ch gives 2026-11-30. Check which is right before changing it — a mid-term replacement often joins on a different day from the one a Wikipedia list records. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.",
           "links": {
-            "item": "https://www.wikidata.org/wiki/Q15794241",
-            "position": "https://www.wikidata.org/wiki/Q18510612"
+            "position": "https://www.wikidata.org/wiki/Q18510612",
+            "item": "https://www.wikidata.org/wiki/Q15794241"
           },
           "payload": {
-            "statement_id": "http://www.wikidata.org/entity/statement/Q15794241-75e402ab-4edd-5d04-01a5-1926876d3082"
+            "position": "Q18510612",
+            "start": "2026-11-30",
+            "wikidata_start": "2026-12-01",
+            "statement_id": "http://www.wikidata.org/entity/statement/Q15794241-75e402ab-4edd-5d04-01a5-1926876d3082",
+            "biography": "https://www.parlament.ch/de/biografie/wd/18118"
           }
         },
         {
@@ -37589,6 +37614,26 @@
         {
           "kind": "MISSING_IDENTIFIER",
           "priority": 5,
+          "member": "Christian Rathgeb",
+          "person_qid": "Q15794241",
+          "person_number": 18118,
+          "qid_source": "name",
+          "constituency": "GR",
+          "parl_group": "RL",
+          "detail": "No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one parlament.ch is joined on (P1307), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.",
+          "links": {
+            "position": "https://www.wikidata.org/wiki/Q18510612",
+            "item": "https://www.wikidata.org/wiki/Q15794241",
+            "property": "https://www.wikidata.org/wiki/Property:P14527"
+          },
+          "payload": {
+            "property": "P14527",
+            "biography": "https://www.parlament.ch/de/biografie/wd/18118"
+          }
+        },
+        {
+          "kind": "MISSING_IDENTIFIER",
+          "priority": 5,
           "member": "Priska Seiler Graf",
           "person_qid": "Q23059252",
           "person_number": 4199,
@@ -38308,6 +38353,28 @@
               "Kreuzlingen (TG)"
             ],
             "biography": "https://www.parlament.ch/de/biografie/wd/4118"
+          }
+        },
+        {
+          "kind": "ADD_PERSON_DATA",
+          "priority": 6,
+          "member": "Christian Rathgeb",
+          "person_qid": "Q15794241",
+          "person_number": 18118,
+          "qid_source": "name",
+          "constituency": "GR",
+          "parl_group": "RL",
+          "detail": "No 'place of birth' (P19) statement, but parlament.ch gives Zürich (ZH). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.",
+          "links": {
+            "position": "https://www.wikidata.org/wiki/Q18510612",
+            "item": "https://www.wikidata.org/wiki/Q15794241"
+          },
+          "payload": {
+            "property": "P19",
+            "values": [
+              "Zürich (ZH)"
+            ],
+            "biography": "https://www.parlament.ch/de/biografie/wd/18118"
           }
         },
         {

@@ -1,23 +1,24 @@
 # Swiss National Council — Wikidata TODO
 
-Generated: 2026-11-23 06:19 UTC
+Generated: 2026-11-30 06:21 UTC
 
 - Position item: [Q18510612](https://www.wikidata.org/wiki/Q18510612)
 - Sitting members (parlament.ch): 200
-- Matched by P1307: 199 (99.5%)
-- Matched by name + birth date: 1
+- Matched by P1307: 198 (99.0%)
+- Matched by name + birth date: 2
 - Not matched at all: 0
 - Open memberships on Wikidata: 1894
-- Suggested edits: 1870
+- Suggested edits: 1873
 
 ## By kind
 
+- Item matched by name but has no unique ID (the source's own): **2**
 - One Wikidata item claimed by several source records: **4**
-- Item matched by name but has no unique ID (the source's own): **1**
-- Recorded as sitting, but the member has left: **1701**
+- Recorded as sitting, but the member has left: **1700**
+- Start date (P580) disagrees with source: **1**
 - Membership missing an electoral district (P768) or group (P4100): **1**
-- Missing the parliament's other identifier — value to be looked up: **5**
-- Personal data the source publishes and Wikidata does not record: **158**
+- Missing the parliament's other identifier — value to be looked up: **6**
+- Personal data the source publishes and Wikidata does not record: **159**
 
 ## Canton: AG (17)
 
@@ -128,10 +129,23 @@ Generated: 2026-11-23 06:19 UTC
 - **[Markus Schnyder](https://www.wikidata.org/wiki/Q123155865)** ([#10841](https://www.parlament.ch/de/biografie/wd/10841)) — No 'place of birth' (P19) statement, but parlament.ch gives Glarus (GL). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Markus Schnyder](https://www.wikidata.org/wiki/Q123155865)** ([#10841](https://www.parlament.ch/de/biografie/wd/10841)) — No 'place of origin' (P1321) statement, but parlament.ch gives Netstal (GL). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 
-## Canton: GR (4)
+## Canton: GR (8)
 
-### Personal data the source publishes and Wikidata does not record (4)
+### Item matched by name but has no unique ID (the source's own) (1)
 
+- **[Christian Rathgeb](https://www.wikidata.org/wiki/Q15794241)** ([#18118](https://www.parlament.ch/de/biografie/wd/18118)) ⚠️ — Add P1307 (Swiss parliament ID) '18118'. The item was found by name and birth date; recording the identifier makes every future comparison exact. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.
+
+### Start date (P580) disagrees with source (1)
+
+- **[Christian Rathgeb](https://www.wikidata.org/wiki/Q15794241)** ([#18118](https://www.parlament.ch/de/biografie/wd/18118)) ⚠️ — Wikidata's start date (P580) is 2026-12-01, but parlament.ch gives 2026-11-30. Check which is right before changing it — a mid-term replacement often joins on a different day from the one a Wikipedia list records. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.
+
+### Missing the parliament's other identifier — value to be looked up (1)
+
+- **[Christian Rathgeb](https://www.wikidata.org/wiki/Q15794241)** ([#18118](https://www.parlament.ch/de/biografie/wd/18118)) ⚠️ — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one parlament.ch is joined on (P1307), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. The item was matched by name and birth date, not by P1307, so please confirm it is the right person. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
+
+### Personal data the source publishes and Wikidata does not record (5)
+
+- **[Christian Rathgeb](https://www.wikidata.org/wiki/Q15794241)** ([#18118](https://www.parlament.ch/de/biografie/wd/18118)) ⚠️ — No 'place of birth' (P19) statement, but parlament.ch gives Zürich (ZH). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.
 - **[Jon Pult](https://www.wikidata.org/wiki/Q19365452)** ([#4281](https://www.parlament.ch/de/biografie/wd/4281)) — No 'number of children' (P1971) statement, but parlament.ch gives 1. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Magdalena Martullo-Blocher](https://www.wikidata.org/wiki/Q1883801)** ([#4167](https://www.parlament.ch/de/biografie/wd/4167)) — No 'place of origin' (P1321) statement, but parlament.ch gives Meilen (ZH), Schattenhalb (BE), Zürich (ZH). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Martin Candinas](https://www.wikidata.org/wiki/Q1447989)** ([#4070](https://www.parlament.ch/de/biografie/wd/4070)) — No 'place of origin' (P1321) statement, but parlament.ch gives Sumvitg (GR). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
@@ -335,7 +349,7 @@ Generated: 2026-11-23 06:19 UTC
 - **[Yvonne Bürgin](https://www.wikidata.org/wiki/Q47250749)** ([#10819](https://www.parlament.ch/de/biografie/wd/10819)) — No 'place of origin' (P1321) statement, but parlament.ch gives Wetzikon (ZH), Bubendorf (BL). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Yvonne Bürgin](https://www.wikidata.org/wiki/Q47250749)** ([#10819](https://www.parlament.ch/de/biografie/wd/10819)) — No 'number of children' (P1971) statement, but parlament.ch gives 3. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 
-## Canton: Other (1703)
+## Canton: Other (1702)
 
 ### One Wikidata item claimed by several source records (4)
 
@@ -344,7 +358,7 @@ Generated: 2026-11-23 06:19 UTC
 - **[Q51879989 (2 source records)](https://www.wikidata.org/wiki/Q51879989)** — parlament.ch has 2 person records pointing at the same Wikidata item Q51879989: #19708, #19738. One item cannot be two people, so either the records are duplicates or one carries the wrong Q-ID. **This is fixed in parlament.ch, not on Wikidata** — nothing here is a Wikidata edit. It is reported because a link like this silently corrupts anything joined through it: whoever reads 'the latest row' for this item gets the other person's.
 - **[Q99305159 (2 source records)](https://www.wikidata.org/wiki/Q99305159)** — parlament.ch has 2 person records pointing at the same Wikidata item Q99305159: #20952, #21038. One item cannot be two people, so either the records are duplicates or one carries the wrong Q-ID. **This is fixed in parlament.ch, not on Wikidata** — nothing here is a Wikidata edit. It is reported because a link like this silently corrupts anything joined through it: whoever reads 'the latest row' for this item gets the other person's.
 
-### Recorded as sitting, but the member has left (1699)
+### Recorded as sitting, but the member has left (1698)
 
 - **[Abraham Louis Tourte](https://www.wikidata.org/wiki/Q18683312)** ([#3432](https://www.parlament.ch/de/biografie/wd/3432)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1851-12-01 to 1854-12-03, so add an end date (P582) of 1854-12-03, and the statement has no start date (P580) either — 1851-12-01 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Abraham Raschle](https://www.wikidata.org/wiki/Q18683295)** ([#2987](https://www.parlament.ch/de/biografie/wd/2987)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1851-12-01 to 1860-12-02, so add an end date (P582) of 1860-12-02, and the statement has no start date (P580) either — 1851-12-01 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
@@ -655,7 +669,6 @@ Generated: 2026-11-23 06:19 UTC
 - **[Christian Clavadetscher](https://www.wikidata.org/wiki/Q1079186)** ([#1802](https://www.parlament.ch/de/biografie/wd/1802)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1943-12-06 to 1955-12-04, so add an end date (P582) of 1955-12-04, and the statement has no start date (P580) either — 1943-12-06 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Christian Eggenberger](https://www.wikidata.org/wiki/Q1079385)** ([#1962](https://www.parlament.ch/de/biografie/wd/1962)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1946-06-12 to 1951-12-02, so add an end date (P582) of 1951-12-02, and the statement has no start date (P580) either — 1946-06-12 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Christian Graf](https://www.wikidata.org/wiki/Q97600201)** ([#2187](https://www.parlament.ch/de/biografie/wd/2187)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1873-07-07 to 1878-12-01, so add an end date (P582) of 1878-12-01, and the statement has no start date (P580) either — 1873-07-07 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
-- **[Christian Rathgeb](https://www.wikidata.org/wiki/Q15794241)** — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; add an end date (P582). parlament.ch gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.
 - **[Christian Rohrer](https://www.wikidata.org/wiki/Q18670203)** ([#3050](https://www.parlament.ch/de/biografie/wd/3050)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1851-12-01 to 1860-12-02, so add an end date (P582) of 1860-12-02, and the statement has no start date (P580) either — 1851-12-01 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Christian Rothenberger](https://www.wikidata.org/wiki/Q2965602)** ([#3068](https://www.parlament.ch/de/biografie/wd/3068)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1908-12-07 to 1919-11-01, so add an end date (P582) of 1919-11-01, and the statement has no start date (P580) either — 1908-12-07 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Christian Rubi](https://www.wikidata.org/wiki/Q1081633)** ([#3078](https://www.parlament.ch/de/biografie/wd/3078)) — Wikidata records an open 'Swiss National Council' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1954-06-21 to 1959-12-06, so add an end date (P582) of 1959-12-06, and the statement has no start date (P580) either — 1954-06-21 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
