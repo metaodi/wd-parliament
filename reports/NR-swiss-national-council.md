@@ -1,26 +1,35 @@
 # Swiss National Council — Wikidata TODO
 
-Generated: 2026-11-30 06:21 UTC
+Generated: 2026-12-07 06:20 UTC
 
 - Position item: [Q18510612](https://www.wikidata.org/wiki/Q18510612)
 - Sitting members (parlament.ch): 200
-- Matched by P1307: 198 (99.0%)
-- Matched by name + birth date: 2
+- Matched by P1307: 197 (98.5%)
+- Matched by name + birth date: 3
 - Not matched at all: 0
 - Open memberships on Wikidata: 1894
-- Suggested edits: 1873
+- Suggested edits: 1872
 
 ## By kind
 
-- Item matched by name but has no unique ID (the source's own): **2**
+- Item matched by name but has no unique ID (the source's own): **3**
 - One Wikidata item claimed by several source records: **4**
-- Recorded as sitting, but the member has left: **1700**
+- Recorded as sitting, but the member has left: **1702**
+- Sitting member, but no position held (P39) statement: **1**
 - Start date (P580) disagrees with source: **1**
 - Membership missing an electoral district (P768) or group (P4100): **1**
 - Missing the parliament's other identifier — value to be looked up: **6**
-- Personal data the source publishes and Wikidata does not record: **159**
+- Personal data the source publishes and Wikidata does not record: **154**
 
-## Canton: AG (17)
+## Canton: AG (19)
+
+### Item matched by name but has no unique ID (the source's own) (1)
+
+- **[Adrian Schoop](https://www.wikidata.org/wiki/Q64483264)** ([#18120](https://www.parlament.ch/de/biografie/wd/18120)) ⚠️ — Add P1307 (Swiss parliament ID) '18120'. The item was found by name and birth date; recording the identifier makes every future comparison exact. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.
+
+### Sitting member, but no position held (P39) statement (1)
+
+- **[Adrian Schoop](https://www.wikidata.org/wiki/Q64483264)** ([#18120](https://www.parlament.ch/de/biografie/wd/18120)) ⚠️ — Add a 'position held' (P39) statement → Swiss National Council (Q18510612) for the whole tenure. parlament.ch lists them as sitting since 2026-12-07. The item was matched by name and birth date, not by P1307, so please confirm it is the right person.
 
 ### Missing the parliament's other identifier — value to be looked up (2)
 
@@ -95,16 +104,18 @@ Generated: 2026-11-30 06:21 UTC
 - **[Patricia von Falkenstein](https://www.wikidata.org/wiki/Q42301642)** ([#4324](https://www.parlament.ch/de/biografie/wd/4324)) — No 'number of children' (P1971) statement, but parlament.ch gives 2. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Sarah Wyss](https://www.wikidata.org/wiki/Q96283678)** ([#4318](https://www.parlament.ch/de/biografie/wd/4318)) — No 'place of origin' (P1321) statement, but parlament.ch gives Basel (BS). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 
-## Canton: FR (11)
+## Canton: FR (10)
 
-### Personal data the source publishes and Wikidata does not record (11)
+### Recorded as sitting, but the member has left (1)
+
+- **[Marie-France Roth Pasquier](https://www.wikidata.org/wiki/Q71813104)** ([#4284](https://www.parlament.ch/de/biografie/wd/4284)) — Add an end date (P582) of 2026-12-31; the membership is open on Wikidata but parlament.ch gives a leaving date.
+
+### Personal data the source publishes and Wikidata does not record (9)
 
 - **[Christine Bulliard-Marbach](https://www.wikidata.org/wiki/Q1083465)** ([#4101](https://www.parlament.ch/de/biografie/wd/4101)) — No 'number of children' (P1971) statement, but parlament.ch gives 3. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Gerhard Andrey](https://www.wikidata.org/wiki/Q72012369)** ([#4245](https://www.parlament.ch/de/biografie/wd/4245)) — No 'place of origin' (P1321) statement, but parlament.ch gives Val-de-Charmey (Cerniat (FR)) (FR). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Gerhard Andrey](https://www.wikidata.org/wiki/Q72012369)** ([#4245](https://www.parlament.ch/de/biografie/wd/4245)) — No 'number of children' (P1971) statement, but parlament.ch gives 2. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Marie-France Roth Pasquier](https://www.wikidata.org/wiki/Q71813104)** ([#4284](https://www.parlament.ch/de/biografie/wd/4284)) — No 'place of origin' (P1321) statement, but parlament.ch gives Gruyères (FR). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
-- **[Marie-France Roth Pasquier](https://www.wikidata.org/wiki/Q71813104)** ([#4284](https://www.parlament.ch/de/biografie/wd/4284)) — No 'number of children' (P1971) statement, but parlament.ch gives 3. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
-- **[Nadine Gobet](https://www.wikidata.org/wiki/Q123158072)** ([#10809](https://www.parlament.ch/de/biografie/wd/10809)) — No 'place of birth' (P19) statement, but parlament.ch gives Lausanne (VD). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Nicolas Kolly](https://www.wikidata.org/wiki/Q123156342)** ([#10836](https://www.parlament.ch/de/biografie/wd/10836)) — No 'number of children' (P1971) statement, but parlament.ch gives 1. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Pierre-André Page](https://www.wikidata.org/wiki/Q21170951)** ([#4169](https://www.parlament.ch/de/biografie/wd/4169)) — No 'place of origin' (P1321) statement, but parlament.ch gives Châtonnaye (FR). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Pierre-André Page](https://www.wikidata.org/wiki/Q21170951)** ([#4169](https://www.parlament.ch/de/biografie/wd/4169)) — No 'number of children' (P1971) statement, but parlament.ch gives 3. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
@@ -177,12 +188,6 @@ Generated: 2026-11-30 06:21 UTC
 - **[Clarence Chollet](https://www.wikidata.org/wiki/Q133699098)** ([#15304](https://www.parlament.ch/de/biografie/wd/15304)) — No 'number of children' (P1971) statement, but parlament.ch gives 3. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Didier Calame](https://www.wikidata.org/wiki/Q123158457)** ([#10850](https://www.parlament.ch/de/biografie/wd/10850)) — No 'place of origin' (P1321) statement, but parlament.ch gives Les Planchettes (NE). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 
-## Canton: NW (1)
-
-### Personal data the source publishes and Wikidata does not record (1)
-
-- **[Regina Durrer-Knobel](https://www.wikidata.org/wiki/Q123154718)** ([#10815](https://www.parlament.ch/de/biografie/wd/10815)) — No 'place of birth' (P19) statement, but parlament.ch gives Stans (NW). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
-
 ## Canton: OW (2)
 
 ### Personal data the source publishes and Wikidata does not record (2)
@@ -192,16 +197,16 @@ Generated: 2026-11-30 06:21 UTC
 
 ## Canton: SG (12)
 
-### Recorded as sitting, but the member has left (1)
+### Recorded as sitting, but the member has left (2)
 
 - **[Lukas Reimann](https://www.wikidata.org/wiki/Q116891)** ([#3901](https://www.parlament.ch/de/biografie/wd/3901)) — Add an end date (P582) of 2026-12-31; the membership is open on Wikidata but parlament.ch gives a leaving date.
+- **[Marcel Dobler](https://www.wikidata.org/wiki/Q19840724)** ([#4190](https://www.parlament.ch/de/biografie/wd/4190)) — Add an end date (P582) of 2027-02-28; the membership is open on Wikidata but parlament.ch gives a leaving date.
 
-### Personal data the source publishes and Wikidata does not record (11)
+### Personal data the source publishes and Wikidata does not record (10)
 
 - **[Franziska Ryser](https://www.wikidata.org/wiki/Q71957069)** ([#4286](https://www.parlament.ch/de/biografie/wd/4286)) — No 'number of children' (P1971) statement, but parlament.ch gives 1. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Lukas Reimann](https://www.wikidata.org/wiki/Q116891)** ([#3901](https://www.parlament.ch/de/biografie/wd/3901)) — No 'place of origin' (P1321) statement, but parlament.ch gives Oberhof (AG). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Marcel Dobler](https://www.wikidata.org/wiki/Q19840724)** ([#4190](https://www.parlament.ch/de/biografie/wd/4190)) — No 'place of origin' (P1321) statement, but parlament.ch gives Appenzell (AI), Rapperswil-Jona (SG). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
-- **[Marcel Dobler](https://www.wikidata.org/wiki/Q19840724)** ([#4190](https://www.parlament.ch/de/biografie/wd/4190)) — No 'number of children' (P1971) statement, but parlament.ch gives 2. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Markus Ritter](https://www.wikidata.org/wiki/Q1771134)** ([#4052](https://www.parlament.ch/de/biografie/wd/4052)) — No 'number of children' (P1971) statement, but parlament.ch gives 3. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Michael Götte](https://www.wikidata.org/wiki/Q1528504)** ([#4335](https://www.parlament.ch/de/biografie/wd/4335)) — No 'number of children' (P1971) statement, but parlament.ch gives 3. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Mike Egger](https://www.wikidata.org/wiki/Q1933122)** ([#4229](https://www.parlament.ch/de/biografie/wd/4229)) — No 'place of origin' (P1321) statement, but parlament.ch gives Berneck (SG). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
@@ -228,12 +233,11 @@ Generated: 2026-11-30 06:21 UTC
 - **[Dominik Blunschy](https://www.wikidata.org/wiki/Q57550766)** ([#10816](https://www.parlament.ch/de/biografie/wd/10816)) — No 'number of children' (P1971) statement, but parlament.ch gives 1. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Marcel Dettling](https://www.wikidata.org/wiki/Q21180915)** ([#4160](https://www.parlament.ch/de/biografie/wd/4160)) — No 'place of origin' (P1321) statement, but parlament.ch gives Oberiberg (SZ). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 
-## Canton: TG (3)
+## Canton: TG (2)
 
-### Personal data the source publishes and Wikidata does not record (3)
+### Personal data the source publishes and Wikidata does not record (2)
 
 - **[Christian Lohr](https://www.wikidata.org/wiki/Q1080853)** ([#4118](https://www.parlament.ch/de/biografie/wd/4118)) — No 'place of origin' (P1321) statement, but parlament.ch gives Kreuzlingen (TG). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
-- **[Kris Vietze](https://www.wikidata.org/wiki/Q123270674)** ([#10806](https://www.parlament.ch/de/biografie/wd/10806)) — No 'place of birth' (P19) statement, but parlament.ch gives Mayen (D) (--). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Kris Vietze](https://www.wikidata.org/wiki/Q123270674)** ([#10806](https://www.parlament.ch/de/biografie/wd/10806)) — No 'number of children' (P1971) statement, but parlament.ch gives 2. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 
 ## Canton: TI (11)
