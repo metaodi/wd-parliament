@@ -1,20 +1,20 @@
 # Swiss Council of States — Wikidata TODO
 
-Generated: 2026-12-07 06:20 UTC
+Generated: 2026-12-14 06:23 UTC
 
 - Position item: [Q18510613](https://www.wikidata.org/wiki/Q18510613)
-- Sitting members (parlament.ch): 46
-- Matched by P1307: 46 (100.0%)
+- Sitting members (parlament.ch): 45
+- Matched by P1307: 45 (100.0%)
 - Matched by name + birth date: 0
 - Not matched at all: 0
 - Open memberships on Wikidata: 323
-- Suggested edits: 317
+- Suggested edits: 316
 
 ## By kind
 
 - One Wikidata item claimed by several source records: **2**
-- Recorded as sitting, but the member has left: **279**
-- Personal data the source publishes and Wikidata does not record: **36**
+- Recorded as sitting, but the member has left: **280**
+- Personal data the source publishes and Wikidata does not record: **34**
 
 ## Canton: AG (3)
 
@@ -118,13 +118,6 @@ Generated: 2026-12-07 06:20 UTC
 - **[Jakob Stark](https://www.wikidata.org/wiki/Q119816)** ([#4241](https://www.parlament.ch/de/biografie/wd/4241)) — No 'place of origin' (P1321) statement, but parlament.ch gives Hohentannen (TG), Teufen (AR). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 - **[Jakob Stark](https://www.wikidata.org/wiki/Q119816)** ([#4241](https://www.parlament.ch/de/biografie/wd/4241)) — No 'number of children' (P1971) statement, but parlament.ch gives 2. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 
-## Canton: TI (2)
-
-### Personal data the source publishes and Wikidata does not record (2)
-
-- **[Marco Chiesa](https://www.wikidata.org/wiki/Q21294613)** ([#4159](https://www.parlament.ch/de/biografie/wd/4159)) — No 'place of origin' (P1321) statement, but parlament.ch gives Lugano (TI). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
-- **[Marco Chiesa](https://www.wikidata.org/wiki/Q21294613)** ([#4159](https://www.parlament.ch/de/biografie/wd/4159)) — No 'number of children' (P1971) statement, but parlament.ch gives 2. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
-
 ## Canton: UR (1)
 
 ### Personal data the source publishes and Wikidata does not record (1)
@@ -152,14 +145,14 @@ Generated: 2026-12-07 06:20 UTC
 - **[Matthias Michel](https://www.wikidata.org/wiki/Q1910152)** ([#4309](https://www.parlament.ch/de/biografie/wd/4309)) — No 'number of children' (P1971) statement, but parlament.ch gives 4. Confirm the figure is current on the biography page before adding it; the source states it as of the member's last update.
 - **[Peter Hegglin](https://www.wikidata.org/wiki/Q1370309)** ([#4153](https://www.parlament.ch/de/biografie/wd/4153)) — No 'place of origin' (P1321) statement, but parlament.ch gives Menzingen (ZG). The source publishes this as text, so it has to be matched to a Wikidata item by hand — which is why this is reported rather than applied.
 
-## Canton: Other (281)
+## Canton: Other (282)
 
 ### One Wikidata item claimed by several source records (2)
 
 - **[Q1668723 (2 source records)](https://www.wikidata.org/wiki/Q1668723)** — parlament.ch has 2 person records pointing at the same Wikidata item Q1668723: #20389, #20390. One item cannot be two people, so either the records are duplicates or one carries the wrong Q-ID. **This is fixed in parlament.ch, not on Wikidata** — nothing here is a Wikidata edit. It is reported because a link like this silently corrupts anything joined through it: whoever reads 'the latest row' for this item gets the other person's.
 - **[Q2522310 (2 source records)](https://www.wikidata.org/wiki/Q2522310)** — parlament.ch has 2 person records pointing at the same Wikidata item Q2522310: #20774, #20775. One item cannot be two people, so either the records are duplicates or one carries the wrong Q-ID. **This is fixed in parlament.ch, not on Wikidata** — nothing here is a Wikidata edit. It is reported because a link like this silently corrupts anything joined through it: whoever reads 'the latest row' for this item gets the other person's.
 
-### Recorded as sitting, but the member has left (279)
+### Recorded as sitting, but the member has left (280)
 
 - **[Abraham Louis Tourte](https://www.wikidata.org/wiki/Q18683312)** ([#3432](https://www.parlament.ch/de/biografie/wd/3432)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1849-11-12 to 1851-10-01, so add an end date (P582) of 1851-10-01, and the statement has no start date (P580) either — 1849-11-12 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Abraham Stocker](https://www.wikidata.org/wiki/Q16146040)** ([#3342](https://www.parlament.ch/de/biografie/wd/3342)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1867-07-01 to 1871-06-01, so add an end date (P582) of 1871-06-01, and the statement has no start date (P580) either — 1867-07-01 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
@@ -375,6 +368,7 @@ Generated: 2026-12-07 06:20 UTC
 - **[Marc Ruchet](https://www.wikidata.org/wiki/Q124106)** ([#3080](https://www.parlament.ch/de/biografie/wd/3080)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1896-12-07 to 1899-12-03, so add an end date (P582) of 1899-12-03, and the statement has no start date (P580) either — 1896-12-07 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Marcel Raisin](https://www.wikidata.org/wiki/Q3289317)** ([#2976](https://www.parlament.ch/de/biografie/wd/2976)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1947-12-01 to 1949-05-14, so add an end date (P582) of 1949-05-14, and the statement has no start date (P580) either — 1947-12-01 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Marcelin Jeanrenaud](https://www.wikidata.org/wiki/Q3166696)** ([#2428](https://www.parlament.ch/de/biografie/wd/2428)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1872-05-27 to 1874-07-01, so add an end date (P582) of 1874-07-01, and the statement has no start date (P580) either — 1872-05-27 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
+- **[Marco Chiesa](https://www.wikidata.org/wiki/Q21294613)** ([#4159](https://www.parlament.ch/de/biografie/wd/4159)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 2019-12-02 to 2026-12-09, so add an end date (P582) of 2026-12-09. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Martin Birmann](https://www.wikidata.org/wiki/Q122793)** ([#1541](https://www.parlament.ch/de/biografie/wd/1541)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1869-12-06 to 1890-08-19, so add an end date (P582) of 1890-08-19, and the statement has no start date (P580) either — 1869-12-06 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Martin Ochsner](https://www.wikidata.org/wiki/Q1904670)** ([#2846](https://www.parlament.ch/de/biografie/wd/2846)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1908-12-07 to 1939-01-08, so add an end date (P582) of 1939-01-08, and the statement has no start date (P580) either — 1908-12-07 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Mathias Eggenberger](https://www.wikidata.org/wiki/Q1908456)** ([#1963](https://www.parlament.ch/de/biografie/wd/1963)) — Wikidata records an open 'Swiss Council of States' membership (no end date), but parlament.ch does not list this person as a sitting member. They have most likely left; parlament.ch records the seat as held from 1971-12-01 to 1975-10-07, so add an end date (P582) of 1975-10-07, and the statement has no start date (P580) either — 1971-12-01 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
