@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30 06:21 UTC",
-  "total_suggestions": 442,
+  "generated": "2026-12-14 06:24 UTC",
+  "total_suggestions": 444,
   "total_members": 180,
   "quickstatements": 193,
   "bodies": [
@@ -10,8 +10,8 @@
       "position_qid": "Q21518678",
       "member_count": 180,
       "matched_by_identifier": 121,
-      "matched_by_name": 23,
-      "unmatched": 36,
+      "matched_by_name": 24,
+      "unmatched": 35,
       "wikidata_open": 167,
       "identifier_mismatches": 0,
       "identifier_hit_rate": 67.2,
@@ -141,6 +141,27 @@
             "parliament_id": "23292",
             "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23292",
             "source_url": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23292"
+          }
+        },
+        {
+          "kind": "ADD_IDENTIFIER",
+          "priority": 1,
+          "member": "Renata Grünenfelder",
+          "person_qid": "Q131939743",
+          "person_number": 22474,
+          "qid_source": "name",
+          "constituency": "4. Wahlkreis (Zürich 6 + 10)",
+          "parl_group": "SP",
+          "detail": "Add P13468 (Zurich Kantonsrat and Regierungsrat member ID) '22474'. The item was found by name and birth date; recording the identifier makes every future comparison exact. The item was matched by name and birth date, not by P13468, so please confirm it is the right person.",
+          "links": {
+            "position": "https://www.wikidata.org/wiki/Q21518678",
+            "item": "https://www.wikidata.org/wiki/Q131939743"
+          },
+          "payload": {
+            "property": "P13468",
+            "parliament_id": "22474",
+            "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474",
+            "source_url": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474"
           }
         },
         {
@@ -1222,24 +1243,6 @@
             "group": null,
             "terms": [],
             "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23292"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "priority": 2,
-          "member": "Renata Grünenfelder",
-          "person_qid": "Q131939743",
-          "person_number": null,
-          "qid_source": null,
-          "constituency": null,
-          "parl_group": null,
-          "detail": "Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; add an end date (P582). the Staatsarchiv's KR-Daten register gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.",
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q131939743",
-            "position": "https://www.wikidata.org/wiki/Q21518678"
-          },
-          "payload": {
-            "statement_id": "http://www.wikidata.org/entity/statement/q131939743-221636e1-425a-0295-477a-e85ace704c81"
           }
         },
         {
@@ -2816,6 +2819,28 @@
             "terms": [],
             "statement_id": "http://www.wikidata.org/entity/statement/q131939954-44b885e1-4cb9-4714-217c-fedb292517d6",
             "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22092"
+          }
+        },
+        {
+          "kind": "ADD_START_DATE",
+          "priority": 3,
+          "member": "Renata Grünenfelder",
+          "person_qid": "Q131939743",
+          "person_number": 22474,
+          "qid_source": "name",
+          "constituency": "4. Wahlkreis (Zürich 6 + 10)",
+          "parl_group": "SP",
+          "detail": "Add a start date (P580) of 2023-05-08; the membership is open but undated, which makes 'who sits today' queries unreliable. The item was matched by name and birth date, not by P13468, so please confirm it is the right person.",
+          "links": {
+            "position": "https://www.wikidata.org/wiki/Q21518678",
+            "item": "https://www.wikidata.org/wiki/Q131939743"
+          },
+          "payload": {
+            "position": "Q21518678",
+            "start": "2023-05-08",
+            "terms": [],
+            "statement_id": "http://www.wikidata.org/entity/statement/q131939743-221636e1-425a-0295-477a-e85ace704c81",
+            "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474"
           }
         },
         {
@@ -5498,6 +5523,29 @@
             "terms": [],
             "statement_id": "http://www.wikidata.org/entity/statement/q131938303-e0d5da80-447c-0980-fe8f-121d87b9dfb1",
             "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=21711"
+          }
+        },
+        {
+          "kind": "ADD_QUALIFIER",
+          "priority": 4,
+          "member": "Renata Grünenfelder",
+          "person_qid": "Q131939743",
+          "person_number": 22474,
+          "qid_source": "name",
+          "constituency": "4. Wahlkreis (Zürich 6 + 10)",
+          "parl_group": "SP",
+          "detail": "Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392). The item was matched by name and birth date, not by P13468, so please confirm it is the right person.",
+          "links": {
+            "position": "https://www.wikidata.org/wiki/Q21518678",
+            "item": "https://www.wikidata.org/wiki/Q131939743"
+          },
+          "payload": {
+            "position": "Q21518678",
+            "district": "Q141045392",
+            "group": null,
+            "terms": [],
+            "statement_id": "http://www.wikidata.org/entity/statement/q131939743-221636e1-425a-0295-477a-e85ace704c81",
+            "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474"
           }
         },
         {
@@ -8447,19 +8495,22 @@
           }
         },
         {
-          "kind": "NO_WIKIDATA_ITEM",
+          "kind": "MISSING_IDENTIFIER",
           "priority": 5,
           "member": "Renata Grünenfelder",
-          "person_qid": null,
+          "person_qid": "Q131939743",
           "person_number": 22474,
-          "qid_source": null,
+          "qid_source": "name",
           "constituency": "4. Wahlkreis (Zürich 6 + 10)",
           "parl_group": "SP",
-          "detail": "'Renata Grünenfelder' sits in the Cantonal Council of Zürich (the Staatsarchiv's KR-Daten register #22474) but no Wikidata item was found, by P13468 or by name. They may need a new item.",
+          "detail": "No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. The item was matched by name and birth date, not by P13468, so please confirm it is the right person.",
           "links": {
-            "position": "https://www.wikidata.org/wiki/Q21518678"
+            "position": "https://www.wikidata.org/wiki/Q21518678",
+            "item": "https://www.wikidata.org/wiki/Q131939743",
+            "property": "https://www.wikidata.org/wiki/Property:P14527"
           },
           "payload": {
+            "property": "P14527",
             "biography": "https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474"
           }
         },

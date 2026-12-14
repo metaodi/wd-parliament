@@ -1,25 +1,25 @@
 # Cantonal Council of Zürich — Wikidata TODO
 
-Generated: 2026-11-30 06:21 UTC
+Generated: 2026-12-14 06:24 UTC
 
 - Position item: [Q21518678](https://www.wikidata.org/wiki/Q21518678)
 - Sitting members (the Staatsarchiv's KR-Daten register): 180
 - Matched by P13468: 121 (67.2%)
-- Matched by name + birth date: 23
-- Not matched at all: 36
+- Matched by name + birth date: 24
+- Not matched at all: 35
 - Open memberships on Wikidata: 167
-- Suggested edits: 442
+- Suggested edits: 444
 
 ## By kind
 
-- Item matched by name but has no unique ID (the source's own): **8**
+- Item matched by name but has no unique ID (the source's own): **9**
 - Sitting member, but no position held (P39) statement: **16**
-- Recorded as sitting, but the member has left: **39**
+- Recorded as sitting, but the member has left: **38**
 - Start date (P580) disagrees with source: **1**
-- Open membership without a start date (P580): **99**
-- Membership missing an electoral district (P768) or group (P4100): **123**
-- Missing the parliament's other identifier — value to be looked up: **119**
-- Sitting member, but no Wikidata item could be found: **36**
+- Open membership without a start date (P580): **100**
+- Membership missing an electoral district (P768) or group (P4100): **124**
+- Missing the parliament's other identifier — value to be looked up: **120**
+- Sitting member, but no Wikidata item could be found: **35**
 - Personal data the source publishes and Wikidata does not record: **1**
 
 ## Electoral district: 1. Wahlkreis (Zürich 1+2) (2)
@@ -472,40 +472,43 @@ Generated: 2026-11-30 06:21 UTC
 
 - **[Sandra Bienek](https://www.wikidata.org/wiki/Q118763557)** ([#21492](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=21492)) — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 
-## Electoral district: 4. Wahlkreis (Zürich 6 + 10) (18)
+## Electoral district: 4. Wahlkreis (Zürich 6 + 10) (21)
+
+### Item matched by name but has no unique ID (the source's own) (1)
+
+- **[Renata Grünenfelder](https://www.wikidata.org/wiki/Q131939743)** ([#22474](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474)) ⚠️ — Add P13468 (Zurich Kantonsrat and Regierungsrat member ID) '22474'. The item was found by name and birth date; recording the identifier makes every future comparison exact. The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
 
 ### Sitting member, but no position held (P39) statement (1)
 
 - **[Jeannette Büsser](https://www.wikidata.org/wiki/Q115931507)** ([#23288](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23288)) — Add a 'position held' (P39) statement → Cantonal Council of Zürich (Q21518678) for the whole tenure. the Staatsarchiv's KR-Daten register lists them as sitting since 2019-05-06.
 
-### Open membership without a start date (P580) (4)
+### Open membership without a start date (P580) (5)
 
 - **[Alexander Jäger](https://www.wikidata.org/wiki/Q131940636)** ([#22244](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22244)) — Add a start date (P580) of 2015-05-18; the membership is open but undated, which makes 'who sits today' queries unreliable.
 - **[Christoph Marty](https://www.wikidata.org/wiki/Q131946068)** ([#23310](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23310)) ⚠️ — Add a start date (P580) of 2021-01-11; the membership is open but undated, which makes 'who sits today' queries unreliable. The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
 - **[Daniela Sun-Güller](https://www.wikidata.org/wiki/Q131940640)** ([#23319](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23319)) ⚠️ — Add a start date (P580) of 2020-07-06; the membership is open but undated, which makes 'who sits today' queries unreliable. The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
+- **[Renata Grünenfelder](https://www.wikidata.org/wiki/Q131939743)** ([#22474](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474)) ⚠️ — Add a start date (P580) of 2023-05-08; the membership is open but undated, which makes 'who sits today' queries unreliable. The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
 - **[Sylvie Matter](https://www.wikidata.org/wiki/Q118287795)** ([#22536](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22536)) — Add a start date (P580) of 2014-11-10; the membership is open but undated, which makes 'who sits today' queries unreliable.
 
-### Membership missing an electoral district (P768) or group (P4100) (6)
+### Membership missing an electoral district (P768) or group (P4100) (7)
 
 - **[Alexander Jäger](https://www.wikidata.org/wiki/Q131940636)** ([#22244](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22244)) — Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392).
 - **[Christoph Marty](https://www.wikidata.org/wiki/Q131946068)** ([#23310](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23310)) ⚠️ — Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392). The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
 - **[Daniela Sun-Güller](https://www.wikidata.org/wiki/Q131940640)** ([#23319](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23319)) ⚠️ — Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392). The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
 - **[Judith Anna Stofer](https://www.wikidata.org/wiki/Q116923760)** ([#22246](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22246)) — Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392).
 - **[Nicola Siegrist](https://www.wikidata.org/wiki/Q113464256)** ([#23317](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23317)) ⚠️ — Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392). The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
+- **[Renata Grünenfelder](https://www.wikidata.org/wiki/Q131939743)** ([#22474](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474)) ⚠️ — Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392). The item was matched by name and birth date, not by P13468, so please confirm it is the right person.
 - **[Sylvie Matter](https://www.wikidata.org/wiki/Q118287795)** ([#22536](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22536)) — Add the missing qualifier(s): electoral district (P768) → 4. Wahlkreis (Zürich 6 + 10) (Q141045392).
 
-### Missing the parliament's other identifier — value to be looked up (6)
+### Missing the parliament's other identifier — value to be looked up (7)
 
 - **[Alexander Jäger](https://www.wikidata.org/wiki/Q131940636)** ([#22244](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22244)) — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 - **[Christoph Marty](https://www.wikidata.org/wiki/Q131946068)** ([#23310](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23310)) ⚠️ — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. The item was matched by name and birth date, not by P13468, so please confirm it is the right person. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 - **[Daniela Sun-Güller](https://www.wikidata.org/wiki/Q131940640)** ([#23319](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23319)) ⚠️ — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. The item was matched by name and birth date, not by P13468, so please confirm it is the right person. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 - **[Judith Anna Stofer](https://www.wikidata.org/wiki/Q116923760)** ([#22246](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22246)) — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 - **[Nicola Siegrist](https://www.wikidata.org/wiki/Q113464256)** ([#23317](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23317)) ⚠️ — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. The item was matched by name and birth date, not by P13468, so please confirm it is the right person. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
+- **[Renata Grünenfelder](https://www.wikidata.org/wiki/Q131939743)** ([#22474](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474)) ⚠️ — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. The item was matched by name and birth date, not by P13468, so please confirm it is the right person. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 - **[Sylvie Matter](https://www.wikidata.org/wiki/Q118287795)** ([#22536](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22536)) — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
-
-### Sitting member, but no Wikidata item could be found (1)
-
-- **Renata Grünenfelder** ([#22474](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22474)) — 'Renata Grünenfelder' sits in the Cantonal Council of Zürich (the Staatsarchiv's KR-Daten register #22474) but no Wikidata item was found, by P13468 or by name. They may need a new item.
 
 ## Electoral district: 5. Wahlkreis (Zürich 7+8) (13)
 
@@ -719,9 +722,9 @@ Generated: 2026-11-30 06:21 UTC
 - **[Mario Senn](https://www.wikidata.org/wiki/Q131940541)** ([#21864](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=21864)) — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 - **[Urs Waser](https://www.wikidata.org/wiki/Q131940589)** ([#22498](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=22498)) — No P14527 (OpenParlData ID) statement. That is this person's id in OpenParlData's register at api.openparldata.ch, which holds one record per person per body, a different register from the one the Staatsarchiv's KR-Daten register is joined on (P13468), so an item can carry one and not the other. No value is offered here because nothing this run reads publishes it — look the person up in that register and add it by hand. — [P14527](https://www.wikidata.org/wiki/Property:P14527)
 
-## Electoral district: Other (39)
+## Electoral district: Other (38)
 
-### Recorded as sitting, but the member has left (39)
+### Recorded as sitting, but the member has left (38)
 
 - **[Albert Gattiker](https://www.wikidata.org/wiki/Q111207211)** ([#12637](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=12637)) — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; the Staatsarchiv's KR-Daten register records the seat as held from 1893-05-15 to 1902-05-19, so add an end date (P582) of 1902-05-19, and the statement has no start date (P580) either — 1893-05-15 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Andrew Katumba](https://www.wikidata.org/wiki/Q131939334)** ([#23220](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23220)) — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; the Staatsarchiv's KR-Daten register records the seat as held from 2014-08-18 to 2025-07-09, so add an end date (P582) of 2025-07-09, and the statement has no start date (P580) either — 2014-08-18 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
@@ -756,7 +759,6 @@ Generated: 2026-11-30 06:21 UTC
 - **[Q131948068](https://www.wikidata.org/wiki/Q131948068)** — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; add an end date (P582). the Staatsarchiv's KR-Daten register gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.
 - **[Q131948077](https://www.wikidata.org/wiki/Q131948077)** — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; add an end date (P582). the Staatsarchiv's KR-Daten register gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.
 - **[Q136579930](https://www.wikidata.org/wiki/Q136579930)** — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; add an end date (P582). the Staatsarchiv's KR-Daten register gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.
-- **[Renata Grünenfelder](https://www.wikidata.org/wiki/Q131939743)** — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; add an end date (P582). the Staatsarchiv's KR-Daten register gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.
 - **[Rosmarie Joss](https://www.wikidata.org/wiki/Q131939444)** ([#23469](https://www.wahlen.zh.ch/krdaten_staatsarchiv/abfrage.php?id=23469)) — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; the Staatsarchiv's KR-Daten register records the seat as held from 2010-05-17 to 2026-04-30, so add an end date (P582) of 2026-04-30, and the statement has no start date (P580) either — 2010-05-17 per the same record. These dates come from the source's historic record rather than from its current-members set, so confirm them on the biography page before applying.
 - **[Samuel Zbinden](https://www.wikidata.org/wiki/Q65070742)** — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; add an end date (P582). the Staatsarchiv's KR-Daten register gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.
 - **[Stefan Feldmann](https://www.wikidata.org/wiki/Q131939400)** — Wikidata records an open 'Cantonal Council of Zürich' membership (no end date), but the Staatsarchiv's KR-Daten register does not list this person as a sitting member. They have most likely left; add an end date (P582). the Staatsarchiv's KR-Daten register gives no leaving date here because the person is outside the current-members set, so the date has to be looked up by hand.
